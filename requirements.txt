@@ -1,0 +1,2 @@
+# 외부 패키지 없음 — Python 3.9+ 표준 라이브러리만 사용합니다.
+# (http.server, json, hmac, ssl)
